@@ -1,0 +1,21 @@
+SITE INICIAL - MUNDIALTRACTOR
+
+Arquivos:
+- index.html: página principal
+- sobre.html: página Sobre
+- privacidade.html: Política de Privacidade
+- termos.html: Termos de Uso
+- css/style.css: estilos personalizados
+
+Como visualizar:
+Abra index.html no navegador. O Bootstrap, Bootstrap Icons e fontes são carregados por CDN, então é necessária conexão com a internet.
+
+IMPORTANTE ANTES DE PUBLICAR:
+1. Confirme que a empresa autorizou o uso do e-mail informado. O domínio parece ser institucional/educacional e pode não ser um canal corporativo.
+2. Confirme se o telefone informado recebe WhatsApp. Por enquanto foi configurado somente como ligação.
+3. Confirme CNPJ, razão social, endereço, atividades e situação cadastral em fonte oficial.
+4. Envie as fotos reais da empresa/produtos para substituir os espaços reservados.
+5. Se instalar Google Ads, Analytics, pixels, cookies, formulários ou mapa incorporado, revise a Política de Privacidade e implemente os avisos/controles de cookies aplicáveis antes de ativá-los.
+6. Revise os textos legais com profissional qualificado. A presença destas páginas não garante aprovação no Google Ads.
+
+O conteúdo não promete estoque, preços, entregas, garantias ou serviços específicos que não foram confirmados.
